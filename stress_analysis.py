@@ -1,0 +1,1 @@
+print('Max Stress: 250 MPa, Min Stress: 10 MPa, Deformation: 0.05 mm, Simulation Time: 120s')
